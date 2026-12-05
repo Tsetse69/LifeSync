@@ -1,0 +1,143 @@
+{
+  "settings": {
+    "studentName": "Student",
+    "currency": "KRW",
+    "usdToKrw": 1350,
+    "theme": "dark",
+    "monthlyBudgetUSD": 600,
+    "budgetWarnPct": 80,
+    "weeklyStudyTargetHours": 15
+  },
+  "items": [
+    {
+      "id": "t1",
+      "type": "task",
+      "title": "ISE4133 Lab Assignment",
+      "category": "Academic",
+      "date": "2026-12-10",
+      "priority": "High",
+      "reminder": "2_days",
+      "completed": false
+    },
+    {
+      "id": "t2",
+      "type": "task",
+      "title": "Database Normalization Worksheet",
+      "category": "Academic",
+      "date": "2026-12-05",
+      "priority": "Normal",
+      "reminder": "same_day",
+      "completed": false
+    },
+    {
+      "id": "t3",
+      "type": "task",
+      "title": "Evening Gym & Stretch",
+      "category": "Personal",
+      "date": "2026-12-06",
+      "priority": "Low",
+      "reminder": "none",
+      "completed": true
+    },
+    {
+      "id": "e1",
+      "type": "exam",
+      "title": "Software Engineering Final",
+      "subject": "ISE4133",
+      "location": "Hi-Tech 204",
+      "date": "2026-12-14",
+      "prepStatus": "In Progress",
+      "reminder": "2_days"
+    },
+    {
+      "id": "e2",
+      "type": "exam",
+      "title": "Probability & Statistics Quiz",
+      "subject": "STAT201",
+      "location": "Main Hall 102",
+      "date": "2026-12-08",
+      "prepStatus": "Ready",
+      "reminder": "1_day"
+    },
+    {
+      "id": "x1",
+      "type": "expense",
+      "title": "Health Insurance",
+      "subcat": "Health & Insurance",
+      "amountUSD": 33.333333333333336,
+      "date": "2026-12-13",
+      "desc": "Monthly student NHIS",
+      "reminder": "3_days"
+    },
+    {
+      "id": "x2",
+      "type": "expense",
+      "title": "Dormitory Rent",
+      "subcat": "Housing & Bills",
+      "amountUSD": 350,
+      "date": "2026-12-07",
+      "desc": "December housing",
+      "reminder": "1_day"
+    },
+    {
+      "id": "x3",
+      "type": "expense",
+      "title": "Cafeteria & Groceries",
+      "subcat": "Food & Dining",
+      "amountUSD": 65,
+      "date": "2026-12-05",
+      "desc": "Weekly groceries",
+      "reminder": "none"
+    }
+  ],
+  "recurring": [
+    {
+      "id": "r1",
+      "title": "Dormitory Rent",
+      "billType": "Rent",
+      "amountUSD": 350,
+      "dayOfMonth": 5
+    },
+    {
+      "id": "r2",
+      "title": "Student Health Insurance",
+      "billType": "Insurance",
+      "amountUSD": 33.333333333333336,
+      "dayOfMonth": 10
+    },
+    {
+      "id": "r3",
+      "title": "Mobile Phone Plan",
+      "billType": "Phone Bill",
+      "amountUSD": 25,
+      "dayOfMonth": 15
+    },
+    {
+      "id": "r4",
+      "title": "Cloud & Music Subscription",
+      "billType": "Subscription",
+      "amountUSD": 10,
+      "dayOfMonth": 20
+    }
+  ],
+  "studySessions": [
+    {
+      "id": "s1",
+      "subject": "ISE4133",
+      "minutes": 90,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "subject": "STAT201",
+      "minutes": 60,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s_1796468905249",
+      "subject": "General Study",
+      "minutes": 25,
+      "date": "2026-12-05"
+    }
+  ]
+}
